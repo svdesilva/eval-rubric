@@ -1,5 +1,7 @@
 # Eval rubric
 
+> **This prototype grew into [celesta](https://github.com/svdesilva/celesta).** Versioned, weighted rubrics now lives in [`celesta.rubrics`](https://github.com/svdesilva/celesta/blob/main/src/celesta/rubrics.py), with tests, docs and a release. This repository is kept for reference and is no longer developed.
+
 **Versioned rubrics** for offline evaluation of LLM / agent outputs—where “vibes” are not a strategy and **weights must sum to 1.0**.
 
 This repo is a **contract** between PM, eng, and (when needed) policy/legal: what we measure, how we aggregate, and what we refuse to optimize away.
